@@ -1,0 +1,1 @@
+ASCII is abbreviated from American Standard Code for Information Interchange 
