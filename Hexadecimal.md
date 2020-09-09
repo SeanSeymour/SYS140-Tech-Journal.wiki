@@ -1,0 +1,1 @@
+Hexadecimal is a computing language that is used because it is easily translatable to Binary.
