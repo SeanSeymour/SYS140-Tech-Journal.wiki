@@ -1,0 +1,1 @@
+Binary is a computing language consisting of 0's and 1's. Known as the "Language of Computers"
