@@ -1,1 +1,5 @@
-**# Welcome to the SYS140-Tech-Journal!**
+**# Welcome to my Tech-Journal!**
+
+**Courses:**
+
+[[SYS-140]]
