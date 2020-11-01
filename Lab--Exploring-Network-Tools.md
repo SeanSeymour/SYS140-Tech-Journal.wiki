@@ -3,7 +3,7 @@ Click on the magnifying glass in the Windows taskbar and type ‘cmd’. Open th
 The command nslookup is used to find the IP address of a host and the hostname for an IP address.
 
 Type into the command prompt window
-nslookup champlain.edu
+**nslookup champlain.edu**
 
 The IP address shown in the ‘Non-authoritative answer’ portion is Champlain’s web server next to “Addresses”
 Copy the output to your GitHub submission and put asterisks next to the IP Address(es).
@@ -19,7 +19,7 @@ Non-authoritative answer:
 Name:    www.champlain.edu
 **Address:  208.115.107.132
 </pre>
-
+**Ping Output**
 <pre>
 C:\WINDOWS\system32>ping 208.115.107.132
 
@@ -34,7 +34,7 @@ Ping statistics for 208.115.107.132:
 Approximate round trip times in milli-seconds:
     Minimum = 86ms, Maximum = 89ms, Average = 88ms
 </pre>
-tracert -d www.champlain.edu
+**tracert -d www.champlain.edu**
 <pre> 
 C:\WINDOWS\system32>tracert -d www.champlain.edu
 
@@ -60,3 +60,4 @@ over a maximum of 30 hops:
 
 Trace complete.
 </pre>
+It took 16 hops to get to the web server of champlain.edu
