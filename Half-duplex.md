@@ -1,0 +1,1 @@
+both directions, but only one direction at a time
