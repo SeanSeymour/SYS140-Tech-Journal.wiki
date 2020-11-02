@@ -20,7 +20,16 @@ If you want to get to a certain layer, you have to go through the [[Other Layers
 
 A network protocol is a communication language. A protocol SUITE is a GROUP of protocols that work together. TCP/IP is what is used today when accessing the internet. The TCP/IP uses [[Multiple protocols]].The TCP/IP model only has four layers, in contrast to the 7 that the OSI model uses. Because of this, it is easier to understand and study. 
 
+**More IPv4 Addressing** 
 
+An IP address is broken down into two parts: the network number, and the host number. The network number is responsible for displaying which network the computer is on. The host number, is responsible for displaying the specific computer on the network. Every device uses a different host number on the same network. 
+
+**Wireless networks overview**
+
+Wireless networks are networks that transmit data over air using infrared or radio frequencies. (2.4GHz or 5 GHz range)Most wireless networks in homes and businesses use radio frequencies. (2.4GHz) Wireless networks operate at layers 1 and 2 of the OSI Model. Wireless networks can be installed indoors or outdoors. Laptops and portable devices usually connect to the internet using wireless networks. 
+
+**Wireless Network Standards**
+[[Table showing and explaining standards]]
  
 
  
