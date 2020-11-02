@@ -8,6 +8,10 @@ Copper media is the most common and most used cabling to connect devices to a ne
 
 **Ethernet Concepts**
 
-Ethernet is the most common type of LAN. We must spend extra time understanding ethernet as people constantly edit Ethernet networks, whether that be by increasing bandwidth, adding and removing devices from the ethernet network, etc... Ethernet was originally designed for [[Half-duplex]] at 10mbps. 
+Ethernet is the most common type of LAN. We must spend extra time understanding ethernet as people constantly edit Ethernet networks, whether that be by increasing bandwidth, adding and removing devices from the ethernet network, etc... Ethernet was originally designed for [[Half-duplex]] at 10mbps. The more connections on an Ethernet Network, the more your network slows down. Nowadays, Ethernet networks support speeds up to 10Gbps, however most support up to 1Gbps. If you see a "T" at the end of "100Base" then that means that the device connected uses a twisted pair cable. Full Duplex more than doubles speeds because with Full duplex, it is transmitting in both directions, meaning less collisions. 
+
+**The OSI Model**
+[[The OSI Model]]
+ 
 
  
