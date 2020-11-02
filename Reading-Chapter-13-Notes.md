@@ -29,7 +29,23 @@ An IP address is broken down into two parts: the network number, and the host nu
 Wireless networks are networks that transmit data over air using infrared or radio frequencies. (2.4GHz or 5 GHz range)Most wireless networks in homes and businesses use radio frequencies. (2.4GHz) Wireless networks operate at layers 1 and 2 of the OSI Model. Wireless networks can be installed indoors or outdoors. Laptops and portable devices usually connect to the internet using wireless networks. 
 
 **Wireless Network Standards**
+
 [[Table showing and explaining standards]]
- 
+
+**Bluetooth**
+
+Bluetooth includes Audio products, visual products, automotive accessories, keyboards, mice, phones, cameras, etc... Bluetooth works in the 2.4GHz range. Standard versions of bluetooth support up to 100 meters of connection, however with version 5, it supports up to 243 meters. Up to eight bluetooth devices can be connected on a small network at a time. Bluetooth is used mostly for short-range wireless solutions. 
+
+**Wireless Network Components**
+
+Major types of wireless network components include USB, PCIe and integrated ports. 
+
+A wireless access point is a device that receives and transmits data from multiple devices that have wireless NICs installed. Wireless routers usually have switch ports built into them. A wireless router is used the same way a normal router is used. 
+
+**Wireless Network Design**
+
+Think of an access point as a Hub. The access point connects to wireless devices that share bandwidth.
+
+It is common that a home network uses both wireless connections and wired connections. You can expand a wireless network by using a wireless repeater. (Range extender)  
 
  
