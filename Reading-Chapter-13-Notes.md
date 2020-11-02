@@ -8,10 +8,12 @@ Copper media is the most common and most used cabling to connect devices to a ne
 
 **Ethernet Concepts**
 
-Ethernet is the most common type of LAN. We must spend extra time understanding ethernet as people constantly edit Ethernet networks, whether that be by increasing bandwidth, adding and removing devices from the ethernet network, etc... Ethernet was originally designed for [[Half-duplex]] at 10mbps. The more connections on an Ethernet Network, the more your network slows down. Nowadays, Ethernet networks support speeds up to 10Gbps, however most support up to 1Gbps. If you see a "T" at the end of "100Base" then that means that the device connected uses a twisted pair cable. Full Duplex more than doubles speeds because with Full duplex, it is transmitting in both directions, meaning less collisions. 
+Ethernet is the most common type of LAN. We must spend extra time understanding ethernet as people constantly edit Ethernet networks, whether that be by increasing bandwidth, adding and removing devices from the ethernet network, etc... Ethernet was originally designed for [[Half-duplex]] at 10mbps. The more connections on an Ethernet Network, the more your network slows down. Nowadays, Ethernet networks support speeds up to 10Gbps, however, most support up to 1Gbps. If you see a "T" at the end of "100Base" then that means that the device connected uses a twisted pair cable. Full Duplex more than doubles speeds because, with Full duplex, it is transmitting in both directions, meaning less collisions. 
 
 **The OSI Model**
-[[The OSI Model]]
+[[The OSI Model]] is how the information transfers across the network. The model has several guidelines, which include (1): How the different transmissions media is arranged. (2): How the network devices use different languages to communicate with each other. (3):How the network devices contact one another. (4): How and when data is transmitted across the network.(5): How data is sent to the correct device. (6): How we know if the network data was properly received. The OSI model provides a structure into which these rules fit. The OSI Model divides networking into different layers so that it is easier to understand. This also helps out the manufacturers. If a manufacturer wants to make a device that works on a certain layer, they only have to focus on that specific layer. In return to making it easier for manufacturers, you get more technology come out a lot faster. 
+
+If you want to get to a certain layer, you have to go through the [[Other Layers]]
  
 
  
