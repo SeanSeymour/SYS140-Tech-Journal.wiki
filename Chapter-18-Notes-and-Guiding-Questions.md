@@ -73,7 +73,7 @@ Four ways to configure wireless networks: PIN, USB, PBC, NFC
 
 You would boot into safe mode for an antivirus program so that way the other infected files cant be opened that would get in the way of running the antivirus program. 
 
-**Bad or Good Idea to restart after suspected infection? **
+**Bad or Good Idea to restart after suspected infection?**
 
 It is a bad idea to Restart after a suspected infection because when you turn it back on, the virus can jump past certain security measures while the computer is being booted up. 
 
