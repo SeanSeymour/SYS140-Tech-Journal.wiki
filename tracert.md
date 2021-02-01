@@ -1,0 +1,1 @@
+the command tracert is used to show the user how many "hops" it took to reach a certain address such as google.com, and tells you which addresses it went through to reach the final destination. To use this command, you simply put "tracert x", x= Desired final destination ex: tracert www.google.com
