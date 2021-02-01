@@ -8,7 +8,7 @@ In this lab, I used basic introductory commands using command prompt to look up 
 
 [[ping]]
 
-[[ipconfig]], [[ipconfig /all]]
+[[ipconfig]], ipconfig /all
 
 [[tracert]]
 
