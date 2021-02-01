@@ -1,0 +1,1 @@
+nslookup is used to look up the name and ip addresses of a service such as youtube.com. To use the nslookup command, you simply type in "nslookup" and then hit enter. After that you will be prompt with ">." where you then proceed to type in your desired search ex: www.youtube.com
