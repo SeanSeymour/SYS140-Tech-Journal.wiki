@@ -1,0 +1,2 @@
+The ping command is used to test your connectivity to a certain ip or server. The ping command tells you the time it took to reach a certain address. 
+You use this command but simply typing "ping x", x= whatever address you are trying to ping. 
