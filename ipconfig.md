@@ -1,0 +1,1 @@
+The ipconfig command is used to find out all of your active network configuration values such as IPv4, Subnet Mask, and Default Gateway. This command is very easy to use. You simply just type "ipconfig" in your command prompt and hit enter.
